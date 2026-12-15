@@ -15,7 +15,7 @@ I build AI agents for learning, with a focus on [Deep Practice](https://marsladd
 **carsales**  
 I worked on AI-powered car search and evaluated search performance and the relevance of results to buyers’ queries.
 
-## Side projects
+## What I’ve been building
 
 - **[Match](https://github.com/yuhaislost/match-unihack-2026)** pairs you with badminton players at your level and suggests courts nearby  
   `TypeScript` `Next.js`
