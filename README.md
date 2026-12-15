@@ -10,7 +10,7 @@ I’m a **Product Engineer at MarsLadder** and I study **Computer Science at Mon
 ## Experience
 
 **MarsLadder**  
-I led [Deep Practice](https://marsladder.com/landing/deep-practice) from defining the product direction to designing its technical architecture. Students talk through their work on a shared whiteboard while an AI tutor asks follow-up questions to help them spot their own mistakes.
+I led the product direction and technical architecture for [Deep Practice](https://marsladder.com/landing/deep-practice), an AI tutor that teaches a full lesson from start to finish. Its agent harness lets the tutor see a student’s work, plan what to teach next, draw on a shared whiteboard and explain each step aloud.
 
 **carsales**  
 I worked on AI-powered car search and evaluated search performance and the relevance of results to buyers’ queries.
